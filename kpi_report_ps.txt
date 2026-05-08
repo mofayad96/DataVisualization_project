@@ -1,0 +1,26 @@
+﻿Number of Orders: 1000
+Total Sales (raw unit_price*qty): 70,329,940.71
+Total Sales (after discounts): 59,686,173.28
+Total Profit: 6,487,847.07
+Average Sales per Transaction: 59,686.17
+
+Sales by Region:
+  - North: 1369612.51
+  - East: 1259792.93
+  - West: 1235608.93
+  - South: 1154250.86
+
+Sales by Category:
+  - Clothing: 1313474.36
+  - Furniture: 1260517.69
+  - Electronics: 1243499.64
+  - Food: 1201773.54
+
+Customer Distribution:
+  - New: 504 (50.4%)
+  - Returning: 496 (49.6%)
+
+Payment Methods Distribution:
+  - Credit Card: 345 (34.5%)
+  - Bank Transfer: 342 (34.2%)
+  - Cash: 313 (31.3%)
